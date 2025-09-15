@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandiaconpatas<3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @font-face {
+            font-family: 'Arcticons';
+            src: 
+            url('fuentes/ArcticonsSans-Regular.woff2') format('woff2'),
+            url('fuentes/ArcticonsSans-Regular.woff') format('woff'),
+            url('fuentes/ArcticonsSans-Regular.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+         @font-face {
+            font-family: 'Royalty';
+            src: 
+            url('fuentes/Free-Royalty.woff2') format('woff2'),
+            url('fuentes/Free-Royalty.woff') format('woff'),
+            url('fuentes/Free-Royalty.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            font-family: 'Arcticons', sans-serif;
+            background: linear-gradient(135deg, #8f397c 0%, #741c4f 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .caja {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .rectangulo-titulo {
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgb(255, 255, 255);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+        }
+
+         .rectangulo-titulo-dos {
+            text-align: center;
+            margin-bottom: 20px;
+            background: rgb(255, 255, 255);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .rectangulo-titulo-dos video {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-top: 2px;
+        }
+        .texto-rectangulo-titulo h1 {
+            font-family: 'Royalty';  
+            font-size: 4rem;
+            -webkit-text-stroke: 1.5px #7e1968; 
+            color: #cc4092;
+            text-shadow: 2px 2px 2px rgba(54, 52, 52, 0.5);
+            margin-bottom: 10px;
+            
+        }
+        .header p {
+            font-size: 1.2rem;
+            color: #c01a1a;
+            opacity: 0.9;
+        }
+
+        .filas-columnas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px 0;
+        }
+
+        .carta-poke {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+        }
+
+        .titulo-carta-poke {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .nombre-pokémon {
+            font-family: 'Royalty';  
+            -webkit-text-stroke: 0.3px #7e1968; 
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #cc4092;
+            text-shadow: 2px 2px 2px rgba(54, 52, 52, 0.);
+        }
+
+        .imágenes {
+            width: 300px;
+            height: 220px;
+            object-fit: contain;
+            border-radius: 15%;
+            object-fit: cover;   
+            padding: 10px;
+            margin: 0 auto 20px;
+            display: block;
+
+        }
+
+
+        .información-pokémones {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 15px;
+
+        }
+
+        .espacios {
+            display: grid;
+            justify-content: left;
+            margin-bottom: 10px;
+            padding: 8px 0;
+            border-bottom: 2px solid #b9b3b1;
+        }
+
+        .espacios-porcentaje {
+            justify-content:center;
+            display: flexbox;
+            padding: 8px 0;
+        }
+
+        .color-primera-info {
+            color: #530f72;
+            font-weight: bold;
+        }
+
+        .texto {
+            color: black
+        }
+
+        .parrafos-información{
+            text-align: justify center;
+            margin: left 50px;
+        }
+
+        .subtexto-rectangulo {
+            color: rgba(0, 0, 0, 0.8)
+        }
+
+        .stats-container {
+            display: flexbox;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding: 8px 0;
+            border-bottom: 1px solid #b9b3b1;
+
+        }
+        
+        .color-click{
+            color: #cc4092;
+        }
+
+        .video-container {
+            flex: 1; /* Toma espacio disponible */
+            max-width: 500px;
+            position: relative; 
+            height: 352px;
+        }
+
+        .musica-container {
+            flex: 1; /* Toma espacio disponible */
+            max-width: 500px;
+        }
+        .contenido-multimedia {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            justify-content: center;
+            margin-top: 1px;
+        }
+
+        .contenido-multimedia video {
+            width: 93%;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .contenido-multimedia iframe {
+            width: 100%;
+            height: 352px; 
+            border-radius: 12px;
+        }
+
+        @media (max-width: 768px) {
+         .contenido-multimedia {
+            flex-direction: column;
+            gap: 10px;
+            }
+    
+            .video-container, .musica-container {
+            max-width: 100%;
+            }
+        }
+
+        .audio-wrapper audio {
+            width: 50%;
+        }
+
+        .portada {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+            object-fit: cover;
+            cursor: pointer;
+            z-index: 2;
+            display: block;
+        }
+
+        .boton-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 60px;
+            color: white;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+            cursor: pointer;
+            z-index: 3;
+            line-height: 1;
+            background: rgba(0, 0, 0, 0.3); 
+            border-radius: 50%; 
+            width: 80px; 
+            height: 80px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            transition: all 0.3s ease; 
+        }
+    </style>
+</head>
+
+<body>
+    <div class="caja">
+        <div class="rectangulo-titulo">
+            <div class="texto-rectangulo-titulo">
+                <span class="subtexto-rectangulo">
+                    <h1> Mi amado <3</h1>
+                    <p>Eres, lo que más quiero en este mundo, eso eres 💗</p>
+                </span>
+            </div>
+        </div>
+
+        <div class="filas-columnas">
+            <!-- Primer salida-->
+            <div class="carta-poke">
+                <div class="titulo-carta-poke">
+                    <h2 class="nombre-pokémon"> 📷 Primer foto</h2>
+                    <img src="images/primerfoto.jpg" alt="nosotros" class="imágenes">
+                </div>
+                            <div class="parrafos-información">
+                                <p>
+                               Esta foto siempre será la <span class="color-click">representación</span> del comienzo, es una de mis fotos <span class="color-click">favoritas</span>, no por como me veía, sino por como nos reímos en el intento fallido de "posar". </p>    
+                            </div>
+            </div>
+
+            <!-- Cicloruta -->
+            <div class="carta-poke">
+                <div class="titulo-carta-poke">
+                    <h2 class="nombre-pokémon"> 🚲 Cicloruta</h2>
+                    <img src="images/segundafoto.jpg"="nosotrosdos" class="imágenes">
+                </div>
+                            <div class="parrafos-información">
+                                <p>
+                               Como olvidar ese día, literalmente <span class="color-click">cambiaste en mí</span> la percepción del deporte, me devolviste a mi infancia, recuerdo como temblaban mis piernas y pensaba que me iba a caer, pero también como soplaba el aire en mi cara, una experiencia única, gracias por esos <span class="color-click">momentos de calidad</span>  que hemos pasado juntos. </p>
+                            </div>        
+             </div>
+                            
+            <!-- viaje -->
+            <div class="carta-poke">
+                            <div class="titulo-carta-poke">
+                                <h2 class="nombre-pokémon"> 🚗Viajecito</h2>
+                                <img src="images/tercerafoto.jpg" alt="nosotrostres" class="imágenes">
+                            </div>
+                            <div class="parrafos-información">
+                                <p>
+                                Esta fotico la pongo, porque fué un <span class="color-click"> día muy bonito,</span> nuestro primer viajecito por fuera de la cuidad, las mejores fresas que me he comido y <span class="color-click"> la mejor compañia.</span></p>
+                            </div>   
+            </div>
+
+            <!-- tragones -->
+            <div class="carta-poke">
+                        <div class="titulo-carta-poke">
+                            <h2 class="nombre-pokémon">🍔Tragones</h2>
+                            <img src="images/cuartafoto.jpg" alt="nosotroscuatro" class="imágenes">
+                        </div>
+                        <div class="parrafos-información"> 
+                            <p>
+                            Las mejores hamburguesitas son las de <span class="color-click">KFC,</span> ese fué el día perfecto para mí, hamburguesitas, <span class="color-click">concierto</span> y el amor de mi vida defendiendome de que me espicharan, pa q más.</p>
+                        </div>  
+            </div>
+                
+
+            <!-- Ali -->
+            <div class="carta-poke">
+                        <div class="titulo-carta-poke">
+                            <h2 class="nombre-pokémon"> 🎙Ali </h2>
+                            <img src="images/quintafoto.jpg" alt="nosotroscinco" class="imágenes">
+                        </div>
+                    <div class="parrafos-información">
+                        <p>
+                        Y sin duda, este ha sido no solo el <span class="color-click"> mejor </span> día mi vida, sino de nosotros, gracias infinitas por compartir esa noche conmigo, la <span class="color-click">melancolía</span> me pone sentimental al recordar ese día, simplemente, <span class="color-click">inefable.</span></p>
+                    </div>
+                    
+            </div>
+                
+            <!-- mifresita -->
+            <div class="carta-poke">
+                        <div class="titulo-carta-poke">
+                            <h2 class="nombre-pokémon">🍓Mi fresita</h2>
+                            <img src="images/sextafoto.jpg" alt="tutu" class="imágenes">
+                        </div>
+                    <div class="parrafos-información">
+                        <p>
+                        Y por último, una de mis <span class="color-click"> fotos favoritas,</span> no necesita contexto, las dos cosas que mas me <span class="color-click"> gustan.</span> </p>
+                    </div>
+            </div>
+        </div>
+         <br>
+         <br>
+         <br>
+        <div class="rectangulo-titulo-dos">
+            <h2>Nuestra historia en un <span class="color-click"><strong>CLICK </strong></span></h2>
+            <br>
+            <div class="audio-wrapper">
+                <audio controls>
+                    <source src="audio/ochomeses.mp3" type="audio/mp3">
+                </audio>
+            </div>
+            <br>
+            <br>
+                <div class="contenido-multimedia">
+                    <div class="video-container">
+                        <!-- IFRAME de YouTube oculto -->
+                        <iframe id="video"
+                                src="https://www.youtube.com/embed/_2B6FyVPr3Y?si=PpyIUJ5rh6oK1xru" title="YouTube video player" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                style="display:none; width:100%; height:315px; border-radius:12px;">
+                        </iframe>
+
+                        <!-- Portada -->
+                        <img src="images/portada.jpg" 
+                            alt="portada"
+                            class="portada"
+                            onclick="this.style.display='none'; document.getElementById('video').style.display='block'; document.getElementById('btnPlay').style.display='none';">
+
+                        <!-- Botón Play -->
+                        <div id="btnPlay" class="boton-play"
+                            onclick="document.querySelector('.portada').style.display='none'; document.getElementById('video').style.display='block'; this.style.display='none';">
+                            ▶
+                        </div>
+                    </div>
+
+                    <!-- Música de Spotify -->
+                    <div class="musica-container">
+                            <iframe data-testid="embed-iframe" 
+                                style="border-radius:12px" src="https://open.spotify.com/embed/track/1atjuKeM5uALVA5HWsSu64?utm_source=generator&theme=0" 
+                                width="100%" 
+                                height="352" 
+                                frameBorder="0" 
+                                allowfullscreen="" 
+                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            
+        </div>
+</body>
+</html>
+
